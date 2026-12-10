@@ -33,14 +33,16 @@ ao P090, cobrindo notas de 1 a 10.
 
 ## Resultado observado
 
-Preencher com o resultado que o n8n retornou em cada execução.
+Verificação feita na caixa de e-mail em 10/12/2026, sem depender do
+histórico de execuções do n8n.
 
-- Cenário detrator: a nota foi avaliada corretamente pelo condicional.
-  Categoria retornada pela IA, preencher. E-mail de reclamação enviado
-  com nome, pedido, nota, categoria e comentário original. Preencher com
-  sim ou não.
-- Cenário promotor: a nota foi avaliada corretamente pelo condicional.
-  E-mail de agradecimento enviado ao cliente. Preencher com sim ou não.
+- Cenário detrator, nota menor que 6: os e-mails de reclamação chegaram ao
+  endereço de destino, com nome, pedido, nota, categoria e comentário
+  original no corpo.
+- Cenário promotor, nota maior ou igual a 9: os e-mails de agradecimento
+  saíram corretamente para o cliente, mencionando nome e pedido.
+- Categoria devolvida pela IA por caso: não registrada nesta verificação,
+  que olhou apenas a chegada dos e-mails.
 
 ## Ponto de atenção identificado no teste
 
