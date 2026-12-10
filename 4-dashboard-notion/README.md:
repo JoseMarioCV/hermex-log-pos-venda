@@ -1,0 +1,10 @@
+# Etapa 4, dashboard de NPS e base de conhecimento
+
+Dashboard no Looker Studio e database de processos no Notion.
+
+## O que vai aqui
+
+- [ ] dashboard-nps.png, print do dashboard
+- [ ] campos-calculados.md, fórmulas de promotores, detratores, NPS e dias
+- [ ] base-conhecimento.md, as três páginas do Notion copiadas em texto
+- [ ] governanca-dados.md, documento de governança
