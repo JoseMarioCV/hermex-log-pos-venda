@@ -6,8 +6,8 @@ jeito, alguns arredondavam para cima e outros prometiam o melhor cenário.
 
 ## O que tem aqui
 
-- [x] README.md, planejamento, briefing e registro de testes
-- [ ] planejamento.md, exportar do documento no Drive em Markdown
+- [X] README.md, planejamento, briefing e registro de testes
+- [X] planejamento.md, exportar do documento no Drive em Markdown
 
 ## Problema
 
