@@ -4,6 +4,6 @@ Fluxo do pós-venda no Miro, matriz RACI e justificativa dos pontos de automaç�
 
 ## O que vai aqui
 
-- [ ] fluxograma-miro.png, exportação do board do Miro
-- [ ] matriz-raci.csv, aba Matriz RACI exportada do Google Sheets
-- [ ] justificativa-automacao.md, por que a planilha de handoff é o ponto mais crítico
+- [X] fluxograma-miro.png, exportação do board do Miro
+- [X] matriz-raci.csv, aba Matriz RACI exportada do Google Sheets
+- [X] justificativa-automacao.md, por que a planilha de handoff é o ponto mais crítico
