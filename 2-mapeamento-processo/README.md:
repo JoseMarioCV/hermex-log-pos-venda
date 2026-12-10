@@ -1,9 +1,41 @@
 # Etapa 2, mapeamento do processo e responsabilidades
 
-Fluxo do pós-venda no Miro, matriz RACI e justificativa dos pontos de automação.
+Fluxo do pós-venda no Miro, matriz RACI e justificativa dos pontos de
+automação.
 
-## O que vai aqui
+## O que tem aqui
 
-- [X] fluxograma-miro.png, exportação do board do Miro
-- [X] matriz-raci.csv, aba Matriz RACI exportada do Google Sheets
-- [X] justificativa-automacao.md, por que a planilha de handoff é o ponto mais crítico
+- [x] fluxograma-miro.png, exportação do board
+- [x] matriz-raci.md, responsabilidades por atividade
+- [x] justificativa-automacao.md, por que o handoff é o ponto de partida
+
+## O que o fluxograma mostra
+
+Início no pedido enviado, registro na planilha de handoff, notificação ao
+pós-vendas, decisão de entrega confirmada, com espera e nova verificação
+enquanto não confirmar, pesquisa de satisfação, classificação do feedback,
+decisão de cliente insatisfeito, notificação da equipe e fim do ciclo.
+
+As seis atividades estão marcadas como candidatas à automação, cada uma
+com o critério que a justifica: rastreabilidade, transferência de
+informação entre equipes, repetitividade, regras claras e criticidade.
+
+## Divergência registrada entre processo e automação
+
+A matriz RACI lista a atividade "Classificar o feedback por categoria e
+urgência". O workflow implementado classifica apenas a categoria, em uma
+das cinco opções Atraso, Defeito, Embalagem, Atendimento ou Outro. Não
+existe roteamento por urgência no fluxo automatizado.
+
+A urgência está prevista no processo desenhado e ainda não está
+implementada na automação. Fica registrado para que a diferença não passe
+despercebida por quem comparar os dois artefatos.
+
+## Nota sobre a matriz
+
+A Logística, que hoje despacha o pedido, não está entre as cinco funções
+da matriz, por isso a primeira atividade aparece sob a Equipe de Vendas.
+O Sistema de Correios aparece apenas como consultado, porque fornece o
+status de rastreio e não executa atividade do processo.
+
+As nove atividades têm exatamente um R e um A.
