@@ -1,84 +1,74 @@
-# Hermex Log, automação do pós-venda e voz do cliente
+# Hermex Log, automação de pós-venda e NPS
 
-Projeto de estudo que automatiza coleta, classificação e análise de feedbacks
-de clientes de uma transportadora fictícia, com assistente de autoatendimento.
+Projeto de estudo fictício, desenvolvido como entregável do Checkpoint da Alura.
+A Hermex Log não é uma empresa real e todos os dados são simulados.
 
-## O problema
-Vendas passa o cliente para o pós-vendas sem handoff definido. Reclamação chega
-por formulário e ninguém classifica. Dúvida sobre devolução e reembolso já está
-documentada, mas o atendente não acha na hora.
+Automação de ponta a ponta do pós-venda de uma transportadora: padronização da
+comunicação de prazos, mapeamento do processo, workflow de NPS no n8n com
+classificação por IA e dashboard gerencial no Looker Studio.
 
-## Objetivo
-Transformar o pós-venda em processo rastreável, com autoatendimento para dúvidas
-repetitivas, classificação automática de feedback e leitura gerencial.
+## As quatro etapas
 
-## Entregáveis
-
+|
+ Etapa 
+|
+ O que foi feito 
+|
+ Evidência 
+|
+|
+---
+|
+---
+|
+---
+|
+|
  1 
 |
- Assistente de autoatendimento 
+ GPT "Hermex Prazos" para padronizar prazo de entrega por estado 
 |
- concluído 
-|
- docs/03 
+`1-assistente-prazos/`
 |
 |
  2 
 |
- Mapeamento do processo 
+ Fluxograma no Miro, matriz RACI e critérios de automação 
 |
- concluído 
-|
- docs/02 
+`2-mapeamento-processo/`
 |
 |
  3 
 |
- Workflow n8n 
+ Workflow n8n de NPS com classificação por Gemini e notificação por Gmail 
 |
- concluído (escopo reduzido) 
-|
- workflow/ + docs/04 
+`3-workflow-n8n/`
 |
 |
  4 
 |
- Dashboard Looker Studio 
+ Dashboard de NPS por região no Looker Studio e base no Notion 
 |
- concluído 
-|
- assets/ + docs/05 
+`4-dashboard-notion/`
 |
 
-## Arquitetura
-![fluxo](assets/arquitetura.png)
-Google Forms -> Google Sheets -> n8n -> classificação por LLM ->
-notificação Gmail + dashboard Looker Studio
+## Fluxo da automação
+
+Google Forms → Google Sheets → n8n → condicional por nota NPS →
+classificação por Gemini (Atraso, Defeito, Atendimento, Embalagem, Outro) →
+e-mail para o pós-vendas (detrator) ou agradecimento ao cliente
 
 ## Stack
-Google Forms, Google Sheets, n8n, API de LLM, Looker Studio, Notion
 
-## Como funciona o workflow
-1. Resposta nova entra na planilha
-2. Gatilho no n8n dispara
-3. Condicional por nota NPS
-4. LLM classifica em Atraso, Defeito, Embalagem, Atendimento ou Outro
-5. Detrator recebe tratamento do pós-vendas, não detrator recebe agradecimento
+ChatGPT (GPTs customizados), Miro, Google Sheets, Google Forms, n8n, Gemini,
+Gmail, Looker Studio, Notion
 
-## Decisões de projeto
-- Por que semântico alimenta o assistente e dado bruto alimenta o dashboard
-- Por que o assistente não concede reembolso nem promete prazo
-- Por que a classificação não tem aprovação manual, só a ação crítica tem
+## Observações e limites identificados
 
-## Limitações conhecidas
-- Coleta só via Google Forms, multicanal não implementado
-- Roteamento só por categoria, sem urgência
-- Base do Notion em rascunho, sem validação do time de pós-vendas
-- Dashboard exige login Google, verificação externa limitada
-- Três das seis métricas pedidas não têm fonte na base atual
-
-## Próximos passos
-Ver docs/07-pendencias-e-proximos-passos.md
+- O corte de NPS difere entre etapa e dashboard, detalhado em `3-workflow-n8n/README.md`
+- Dashboard construído sobre a base importada do CSV, não sobre a aba do Forms
+- Dados, nomes e e-mails são fictícios
 
 ## Autor
-Zé Mário
+
+Zé Mário, em transição de carreira para dados, IA e automação.
