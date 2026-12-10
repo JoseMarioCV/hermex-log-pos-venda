@@ -9,48 +9,12 @@ classificação por IA e dashboard gerencial no Looker Studio.
 
 ## As quatro etapas
 
-|
- Etapa 
-|
- O que foi feito 
-|
- Evidência 
-|
-|
----
-|
----
-|
----
-|
-|
- 1 
-|
- GPT "Hermex Prazos" para padronizar prazo de entrega por estado 
-|
-`1-assistente-prazos/`
-|
-|
- 2 
-|
- Fluxograma no Miro, matriz RACI e critérios de automação 
-|
-`2-mapeamento-processo/`
-|
-|
- 3 
-|
- Workflow n8n de NPS com classificação por Gemini e notificação por Gmail 
-|
-`3-workflow-n8n/`
-|
-|
- 4 
-|
- Dashboard de NPS por região no Looker Studio e base no Notion 
-|
-`4-dashboard-notion/`
-|
+| Etapa | O que foi feito | Evidência |
+|---|---|---|
+| 1 | GPT Hermex Prazos para padronizar prazo de entrega por estado | 1-assistente-prazos |
+| 2 | Fluxograma no Miro, matriz RACI e critérios de automação | 2-mapeamento-processo |
+| 3 | Workflow n8n de NPS com classificação por Gemini e notificação por Gmail | 3-workflow-n8n |
+| 4 | Dashboard de NPS por região no Looker Studio e base no Notion | 4-dashboard-notion |
 
 ## Fluxo da automação
 
