@@ -6,8 +6,8 @@ LLM e notificação por Gmail.
 ## O que vai aqui
 
 - [X] Hermex-NPS-Automacao.json, workflow exportado do n8n
-- [ ] prompt-classificacao.md, prompt usado no nó do Gemini
-- [ ] testes.md, cenário detrator e cenário promotor
+- [X] prompt-classificacao.md, prompt usado no nó do Gemini
+- [X] testes.md, cenário detrator e cenário promotor
 
 ## Inconsistência conhecida
 
